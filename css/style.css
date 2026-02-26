@@ -1,0 +1,11 @@
+.topo {
+    background-image: url("fundo_1.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    
+    height: 300px;      /* aumenta pra testar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
